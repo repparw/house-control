@@ -113,6 +113,12 @@ html.mode-editor, html.mode-editor body { user-select: none; }
 .p-ac rect { fill: #5db2ff; stroke: #0a0e1a; stroke-width: 0.04; cursor: move; }
 .p-ac .flow { stroke: #5db2ff; stroke-width: 0.04; stroke-linecap: round; opacity: 0.6; fill: none; pointer-events: none; }
 .p-ac.sel rect { stroke: #fff; stroke-width: 0.07; }
+.p-cam rect { fill: #e8ecf4; stroke: #0a0e1a; stroke-width: 0.03; cursor: move; }
+.p-cam .lens { fill: #1b2740; stroke: #7cc4ff; stroke-width: 0.025; pointer-events: none; }
+.p-cam .wedge { fill: rgba(124, 196, 255, 0.13); stroke: rgba(124, 196, 255, 0.55); stroke-width: 0.025; stroke-dasharray: 0.08 0.06; pointer-events: none; }
+.p-cam.linked rect { fill: #9fd4ff; }
+.p-cam.sel rect { stroke: #fff; stroke-width: 0.06; }
+.p-cam.sel .wedge { fill: rgba(124, 196, 255, 0.24); stroke: #9fd4ff; }
 
 .p-light { cursor: move; }
 .p-light circle, .p-light rect { fill: #ffb46b; stroke: #0a0e1a; stroke-width: 0.04; }
@@ -433,7 +439,7 @@ html.ios.mode-editor body { background: var(--bg); }
 
 .editor.phone .hit { fill: transparent; stroke: none; }
 .editor.phone .p-hit { stroke: transparent; stroke-width: 0.6; }
-.editor.phone .p-room rect, .editor.phone .p-furn rect, .editor.phone .p-light, .editor.phone .p-ac rect, .editor.phone .p-open { cursor: default; }
+.editor.phone .p-room rect, .editor.phone .p-furn rect, .editor.phone .p-light, .editor.phone .p-ac rect, .editor.phone .p-cam rect, .editor.phone .p-open { cursor: default; }
 .editor.phone .p-room:hover rect { filter: none; }
 
 .p-tools {
@@ -575,3 +581,28 @@ html.ios.mode-editor body { background: var(--bg); }
 .notice .icon { color: #ff7a66; margin-top: 1px; }
 .notice b { display: block; margin-bottom: 3px; font-size: 13.5px; color: var(--text, #f3f5fa); }
 .notice span { color: rgba(222, 230, 247, 0.72); }
+
+/* Christmas: a tree from above, and a garland along its wall. */
+.p-light.tree .crown { fill: rgba(47, 140, 82, 0.55); stroke: #0a0e1a; stroke-width: 0.03; }
+.p-light.tree .branches { stroke: rgba(160, 230, 180, 0.6); stroke-width: 0.03; fill: none; }
+.p-light.tree .star { fill: #ffd25e; stroke: none; }
+.p-light.tree.sel .crown { stroke: #fff; stroke-width: 0.07; }
+.p-light.tree.linked .crown { stroke: #6ee7a0; stroke-width: 0.06; }
+.p-light.garland .wire { fill: rgba(30, 60, 40, 0.75); stroke: none; }
+.p-light.garland .bulb { fill: #ffd27a; stroke: none; }
+.p-light.garland.sel .wire { stroke: #fff; stroke-width: 0.05; }
+.p-light.garland.linked .wire { stroke: #6ee7a0; stroke-width: 0.04; }
+
+/* A robot vacuum at its dock. */
+.p-vac { cursor: move; }
+.p-vac .body { fill: #e9edf3; stroke: #0a0e1a; stroke-width: 0.04; }
+.p-vac .turret { fill: #8b95a8; stroke: none; }
+.p-vac.linked .body { stroke: #6ee7a0; stroke-width: 0.06; }
+.p-vac.sel .body { stroke: #fff; stroke-width: 0.08; }
+.p-tv { cursor: move; }
+.p-tv .body { fill: rgba(90, 70, 54, 0.55); stroke: rgba(255, 255, 255, 0.35); stroke-width: 0.025; }
+.p-tv.wall .body { fill: rgba(20, 22, 28, 0.9); }
+.p-tv .screen { stroke: #7fb0ff; stroke-width: 0.07; stroke-linecap: round; fill: none; }
+.p-tv .hit { fill: transparent; stroke: none; }
+.p-tv.linked .body { stroke: #6ee7a0; stroke-width: 0.05; }
+.p-tv.sel .body { stroke: #fff; stroke-width: 0.06; }
